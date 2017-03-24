@@ -1,0 +1,3 @@
+```C++
+class Sprite
+```
