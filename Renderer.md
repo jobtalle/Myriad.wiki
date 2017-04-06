@@ -1,5 +1,3 @@
-# Renderer
-
 Renderer is the main class of Myriad.
 
 ```C++
