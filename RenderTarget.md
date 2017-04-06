@@ -1,12 +1,10 @@
-
+TODO
 
 ```C++
 class RenderTarget : public DefaultRenderTarget
 ```
 
-
 ## Functions
-
 
 | Public                                      	|
 |---------------------------------------	|
