@@ -7,7 +7,7 @@ class Renderer
 ## Functions
 
 
-|                                       	|
+| Public                                      	|
 |---------------------------------------	|
 | [myr::Renderer::Renderer](#renderer)  	|
 | [myr::Renderer::render](#render)                 	|
