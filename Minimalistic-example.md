@@ -10,6 +10,8 @@ In the render loop, the screen is cleared first. This is done by fetching the de
 
 After the render target is bound and cleared, the draw function of the previously created sprite is called and the sprite is drawn.
 
+Finally, the `render` function of the renderer is called. This ensures all draw calls are processed and the result will be visible after the next buffer swap.
+
 # Source in C++
 ```cpp
 #include "myriad.h"
@@ -31,5 +33,7 @@ void render()
   renderer->getDefaultRenderTarget().clear();
 
   sprite->draw(50, 30);
+
+  renderer->render();
 }
 ```
