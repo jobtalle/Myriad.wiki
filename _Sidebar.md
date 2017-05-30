@@ -2,11 +2,11 @@
 
 * Compiling
 
+* Basics
+
 * Core classes
   * [[Renderer]]
   * [[RenderTarget]]
-  * [[DefaultRenderTarget]]
-  * [[Shader]]
   * [[Sprite]]
 
 * Utility classes
