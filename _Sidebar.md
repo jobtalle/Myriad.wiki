@@ -9,6 +9,9 @@
   * [[RenderTarget]]
   * [[Sprite]]
 
+* Virtual classes
+  * [[SpriteDecoder]]
+
 * Utility classes
   * [[Vector]]
   * [[Color]]
