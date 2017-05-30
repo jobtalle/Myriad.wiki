@@ -1,57 +1,56 @@
 | Functions |
-|---------------------------------------|
-| [myr::Renderer::Renderer](#renderer) |
-| [myr::Renderer::render](#render) |
-| [myr::Renderer::setRect](#setrect) |
-| [myr::Renderer::getRect](#getrect) |
-| [myr::Renderer::getDefaultRenderTarget](#getdefaultrendertarget) |
-| [myr::Renderer::getDefaultShader](#getdefaultshader) |
+|-|
+| [Renderer](#renderer) |
+| [render](#render) |
+| [getRect](#getrect) |
+| [setRect](#setrect) |
+| [getDefaultRenderTarget](#getdefaultrendertarget) |
 
+# _Renderer_
+Constructs a renderer, which manages all [[render targets|RenderTarget]] and represents a render system managed by Myriad.
 
-### Renderer
-
-The constructor is called with a `Color` and a `Rect`. The size of `rect` should correspond to the window size.
-
-```C++
-myr::Renderer::Renderer(const Color clearColor, const Rect rect)
+### C++ Specification
+```c++
+Renderer(const Color clearColor, const Rect rect)
+Renderer(const Color clearColor, const Rect rect, const unsigned char atom)
 ```
 
-### Render
+### Parameters
+* A [[color|Color]], which is the color the default render target will clear to.
+* A [[rectangle|Rect]], typically the resolution of the window.
+* The minimum atoms size of the sprite atlas. This is the minimum square size a sprite will use on the texture atlas when it is active. If a sprite needs more room, it's dimensions will be a multiple of the atom size. If this parameter is not provided, Myriad will set it itself.
 
-TODO
+# _render_
+Processes all the render calls given while [[render targets|RenderTarget]] associated with this renderer were bound. This function should be called before swapping the buffers.
 
-```C++
-void myr::Renderer::render()
+### C++ Specification
+```c++
+void render()
 ```
 
-### setRect
+# _getRect_
+Returns a [[rectangle|Rect]] representing the size of the default render target.
 
-Used to set a new render size. Needs a [`Rect`](rect)
-
-```C++
-void myr::Renderer::setRect(const Rect rect)
+### C++ Specification
+```c++
+Rect getRect()
 ```
 
-### getRect
+# _setRect_
+Sets the [[rectangle|Rect]] which should match the size of the window in which the render target is active.
 
-Returns a constant ['Rect'](rect), used by `Renderer`.
-
-```C++
-myr::Rect myr::Renderer::getRect() const
+### C++ Specification
+```c++
+void setRect(const Rect rect)
 ```
 
-### getDefaultRenderTarget
+### Parameters
+* A [[rectangle|Rect]] representing the size of the window.
 
-Returns a reference to the default [`RenderTarget`](rendertarget).
+# _getDefaultRenderTarget_
+Returns a reference to the default render target on which everything will be rendered unless a custom render target is bound. This is the default framebuffer in OpenGL. Note that the default render target exposes less functionality than [[custom render targets|RenderTarget]]; setting the size of the custom render target should be done through the renderer that owns it.
 
-```C++
-myr::DefaultRenderTarget &myr::Renderer::getDefaultRenderTarget()
-```
-
-### getDefaultShader
-
-Returns a reference to the default [`Shader`](shader).
-
-```C++
-myr::Shader &myr::Renderer::getDefaultShader()
+### C++ Specification
+```c++
+DefaultRenderTarget &getDefaultRenderTarget()
 ```
