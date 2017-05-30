@@ -18,7 +18,7 @@ Renderer(const Color clearColor, const Rect rect, const unsigned char atom);
 ### Parameters
 * A [[color|Color]], which is the color the default render target will clear to.
 * A [[rectangle|Rect]], typically the resolution of the window.
-* The minimum atoms size of the sprite atlas. This is the minimum square size a sprite will use on the texture atlas when it is active. If a sprite needs more room, it's dimensions will be a multiple of the atom size. If this parameter is not provided, Myriad will set it itself.
+* The minimum atoms size of the sprite atlas. This is the minimum square size a sprite will use on the texture atlas when it is active. If a sprite needs more room, it's dimensions will be a multiple of the atom size. If this parameter is not provided, Myriad will set it itself. Note that the atlas texture size will be _128 * atom_ squared; if this texture size is not supported by the driver, atom will be set to the highest value possible.
 
 # _render_
 Processes all the render calls given while [[render targets|RenderTarget]] associated with this renderer were bound. This function should be called before swapping the buffers.
