@@ -1,8 +1,8 @@
 * [[Home]]
 
-* Compiling
+* [[Compiling]]
 
-* Basics
+* [[Minimalistic example]]
 
 * Core classes
   * [[Renderer]]
