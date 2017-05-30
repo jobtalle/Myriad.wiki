@@ -11,8 +11,8 @@ Constructs a renderer, which manages all [[render targets|RenderTarget]] and rep
 
 ### C++ Specification
 ```c++
-Renderer(const Color clearColor, const Rect rect)
-Renderer(const Color clearColor, const Rect rect, const unsigned char atom)
+Renderer(const Color clearColor, const Rect rect);
+Renderer(const Color clearColor, const Rect rect, const unsigned char atom);
 ```
 
 ### Parameters
@@ -25,7 +25,7 @@ Processes all the render calls given while [[render targets|RenderTarget]] assoc
 
 ### C++ Specification
 ```c++
-void render()
+void render();
 ```
 
 # _getRect_
@@ -33,7 +33,7 @@ Returns a [[rectangle|Rect]] representing the size of the default render target.
 
 ### C++ Specification
 ```c++
-Rect getRect()
+Rect getRect();
 ```
 
 # _setRect_
@@ -41,7 +41,7 @@ Sets the [[rectangle|Rect]] which should match the size of the window in which t
 
 ### C++ Specification
 ```c++
-void setRect(const Rect rect)
+void setRect(const Rect rect);
 ```
 
 ### Parameters
@@ -52,5 +52,5 @@ Returns a reference to the default render target on which everything will be ren
 
 ### C++ Specification
 ```c++
-DefaultRenderTarget &getDefaultRenderTarget()
+DefaultRenderTarget &getDefaultRenderTarget();
 ```
