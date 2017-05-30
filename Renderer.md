@@ -1,10 +1,10 @@
-| Functions |
-|-|
-| [Renderer](#renderer) |
-| [render](#render) |
-| [getRect](#getrect) |
-| [setRect](#setrect) |
-| [getDefaultRenderTarget](#getdefaultrendertarget) |
+| Return type | Function|
+|-:|:-|
+|| [`Renderer(clearColor, rect, atom)`](#renderer) |
+| `void` | [`render()`](#render) |
+| `Rect` | [`getRect()`](#getrect) |
+| `void` | [`setRect(rect)`](#setrect) |
+| `DefaultRenderTarget &` | [`getDefaultRenderTarget()`](#getdefaultrendertarget) |
 
 # _Renderer_
 Constructs a renderer, which manages all [[render targets|RenderTarget]] and represents a render system managed by Myriad.
