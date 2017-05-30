@@ -5,7 +5,7 @@ Myriad is an OpenGL based 2D rendering engine. OpenGL versions 3.3 and up are su
 * Primitives, like lines and circles
 * Polygons
 
-Myriad does not know about or enforce any file formats; the system supplies virtual classes which can be overridden to supply data to Myriad.
+Myriad does not know about or enforce any file formats; the system supplies virtual classes which can be overridden to supply data to Myriad (E.G. [[SpriteDecoder|SpriteDecoder]]).
 
 Window creation and input is up to the user; Myriad works in any window with an OpenGL context.
 
