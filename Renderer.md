@@ -1,20 +1,11 @@
-Renderer is the main class of Myriad.
-
-```C++
-class Renderer
-```
-
-## Functions
-
-
-| Public                                      	|
-|---------------------------------------	|
-| [myr::Renderer::Renderer](#renderer)  	|
-| [myr::Renderer::render](#render)                 	|
-| [myr::Renderer::setRect](#setrect)                	|
-| [myr::Renderer::getRect](#getrect)                	|
-| [myr::Renderer::getDefaultRenderTarget](#getdefaultrendertarget) 	|
-| [myr::Renderer::getDefaultShader](#getdefaultshader)       	|
+| Functions |
+|---------------------------------------|
+| [myr::Renderer::Renderer](#renderer) |
+| [myr::Renderer::render](#render) |
+| [myr::Renderer::setRect](#setrect) |
+| [myr::Renderer::getRect](#getrect) |
+| [myr::Renderer::getDefaultRenderTarget](#getdefaultrendertarget) |
+| [myr::Renderer::getDefaultShader](#getdefaultshader) |
 
 
 ### Renderer
